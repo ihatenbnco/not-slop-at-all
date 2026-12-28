@@ -63,6 +63,14 @@
 </script>
 <noscript><div><img src="https://mc.yandex.ru/watch/116072084" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 <!-- /Yandex.Metrika counter -->
+<script src="https://cdn.mxpnl.com/libs/mixpanel-2-latest.min.js"></script>
+<script>
+  mixpanel.init('c29b1c5bc216609ce68ddfc093d45e93', { debug: true });
+  mixpanel.track('Page Viewed', {
+    page_path: window.location.pathname,
+    page_title: document.title
+  });
+</script>
 </head>
 <body>
 <div class="blob"></div><div class="blob"></div>
